@@ -27,7 +27,7 @@ La arquitectura combina dispositivos IoT, red y aplicación en cuatro capas:
 4. **Capa de Aplicación:** Tablero de control accesible desde navegador en PC o móvil autorizado.  
 
 <p align="center">  
-  <img width="740" height="706" alt="Arquitectura IoT" src="https://github.com/user-attachments/assets/bd4dc012-bab0-4969-9b51-d94fbdb09bcf" />  
+  <img width="1093" height="479" alt="image" src="https://github.com/user-attachments/assets/613fb8fd-2120-4307-acfa-e933e947b790" />  
 </p>  
 
 ---
