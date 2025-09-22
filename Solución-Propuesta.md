@@ -41,7 +41,7 @@ La arquitectura combina dispositivos IoT, red y aplicación en cuatro capas:
 - **Módulo de Tablero Web:** interfaz web para datos en tiempo real e históricos.  
 
 <p align="center">  
-  <img width="543" height="561" alt="Componentes Software" src="https://github.com/user-attachments/assets/455dfeca-1031-47cb-9dad-5763d52e9f54" />  
+<img width="740" height="706" alt="image" src="https://github.com/user-attachments/assets/52acc811-c799-4cbc-8900-0936ad16582d" />
 </p>  
 
 ---
