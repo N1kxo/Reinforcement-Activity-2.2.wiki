@@ -23,3 +23,5 @@
 * Tablero web con datos en vivo e histórico reciente.
 
 * Restricción de acceso validada: solo usuarios conectados a la WLAN local acceden al tablero.
+
+(Capturas cisco y wokwi si se usa)
