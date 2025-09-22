@@ -2,7 +2,7 @@
 
 1. Diagrama de bloques:
 
-`
+```
 @startuml
 title Arquitectura IoT – Monitoreo de Taludes
 
@@ -42,12 +42,11 @@ package "Capa de Aplicación" {
 [Router WLAN Alcaldía] --> [Tablero Web en PC/Móvil]
 [Usuario Autoridad Local] --> [Tablero Web en PC/Móvil]
 @enduml
-
-`
+```
 
 2. Diagrama de Componentes:
 
-`
+```
 @startuml
 title Componentes Software – Sistema IoT
 
@@ -88,12 +87,11 @@ component "Módulo de Tablero Web" {
 [Interfaz Web] --> [Historial de datos]
 [Historial de datos] --> [Base de datos local]
 @enduml
-
-`
+```
 
 3. Diagrama de Actividades:
 
-`
+```
 @startuml
 title Flujo de Actividad – Monitoreo de Taludes
 
@@ -114,4 +112,4 @@ endif
 
 stop
 @enduml
-`
+```
