@@ -17,7 +17,7 @@ En esta etapa se buscó validar la **conectividad y seguridad de acceso al table
 2. **Restricción de acceso:** intentos de conexión desde dispositivos fuera de la WLAN fueron bloqueados.  
 3. **Visualización del tablero:** el navegador del PC mostró datos en tiempo real e histórico de manera estable.  
 
->! *Este escenario demostró que el diseño cumple con la restricción de acceso local, garantizando seguridad de datos y evitando dependencia de internet externo.*  
+> *Este escenario demostró que el diseño cumple con la restricción de acceso local, garantizando seguridad de datos y evitando dependencia de internet externo.*  
 
 ---
 
