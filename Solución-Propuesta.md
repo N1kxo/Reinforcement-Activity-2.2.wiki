@@ -22,7 +22,7 @@ La arquitectura combina dispositivos IoT, red y aplicación:
 
 4. Capa de Aplicación: Tablero de control accesible desde navegador en PC o móvil autorizado.
 
-(Diagramas de bloques)
+<img width="740" height="706" alt="image" src="https://github.com/user-attachments/assets/bd4dc012-bab0-4969-9b51-d94fbdb09bcf" />
 
 ### Diseño modular
 
@@ -36,7 +36,13 @@ La arquitectura combina dispositivos IoT, red y aplicación:
 
 - **Módulo de Tablero Web:** interfaz web para datos en tiempo real e históricos.
 
-(Diagrmas de software UML)
+<img width="543" height="561" alt="image" src="https://github.com/user-attachments/assets/455dfeca-1031-47cb-9dad-5763d52e9f54" />
+
+### Flujo de Actividad del Sistema
+
+Se describe el ciclo de operación desde la captura de datos hasta la visualización, incluyendo decisiones lógicas. Esto cumple con “Representación clara del flujo de datos y decisiones”.
+
+<img width="543" height="561" alt="image" src="https://github.com/user-attachments/assets/f121165e-3cf1-4d88-8b87-931cebc4163c" />
 
 ### Protocolos de Red
 
