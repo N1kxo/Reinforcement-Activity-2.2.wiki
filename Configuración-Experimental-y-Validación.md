@@ -21,32 +21,7 @@ En esta etapa se buscó validar la **conectividad y seguridad de acceso al table
 
 ---
 
-## 3.2 Simulación en Wokwi  
-
-Para validar la lógica embebida y los sensores, se utilizó el simulador **Wokwi**.  
-
-**Configuración implementada:**  
-- ESP32 con cuatro sensores virtuales:  
-  - **Inclinómetro** (ángulo de inclinación).  
-  - **Sensor de humedad** del suelo.  
-  - **Acelerómetro/vibración** para actividad sísmica.  
-  - **Pluviómetro** para intensidad de lluvia.  
-- Rutinas **ISR** para garantizar captura inmediata de datos sin bloquear el flujo principal.  
-- Implementación de la **lógica de fusión**: combinación de al menos 3 señales sobre umbrales para validar una alerta.  
-- Activación de **sirena y LED** como notificación local.  
-- Comunicación HTTP para envío de datos al servidor web embebido.  
-
-**Pruebas realizadas:**  
-1. **Variación gradual de humedad:** se simuló un aumento progresivo hasta superar el umbral → alerta activada.  
-2. **Vibración súbita:** prueba de detección inmediata en ISR, confirmando capacidad de respuesta en tiempo real.  
-3. **Condiciones combinadas:** inclinación + lluvia + humedad activaron alerta tras superar los umbrales.  
-4. **Prueba de falsos positivos:** una sola variable fuera de rango **no generó alerta**, validando la eficacia de la lógica de fusión.  
-
-> *Este escenario confirmó la robustez del sistema embebido y su capacidad de detección confiable sin generar alarmas innecesarias.*  
-
----
-
-## 3.3 Resultados y Análisis  
+## 3.2 Resultados y Análisis  
 
 Los experimentos permitieron validar de manera integral la solución:  
 
@@ -63,9 +38,8 @@ Los experimentos permitieron validar de manera integral la solución:
 
 ---
 
-## 3.4 Evidencia Visual  
+## 3.3 Evidencia Visual  
 
 - Capturas de Cisco Packet Tracer mostrando topología de red y validación de acceso.  
-- Capturas de Wokwi con sensores virtuales, código del ESP32 y activación de alarmas.  
 
 *(Se incluirán en anexos del repositorio).*  
