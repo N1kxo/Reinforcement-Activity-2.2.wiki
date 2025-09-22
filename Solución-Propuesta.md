@@ -1,18 +1,18 @@
 # Restricciones de Diseño
 
-* **Técnicas**
+* **Técnicas:**
 Uso de un **ESP32**, sensores de inclinación, humedad, vibración y lluvia; servidor web embebido; interrupciones para captura de datos.
 
-* **Regulatorias**
+* **Regulatorias:**
 Acceso restringido exclusivamente a la **WLAN de la Alcaldía** (sin uso de internet ni nube externa).
 
-* **Económicas**
+* **Económicas:**
 Hardware accesible y software libre (**Arduino IDE**, simuladores como **Wokwi** y **Cisco Packet Tracer**).
 
-* **Escalabilidad**
+* **Escalabilidad:**
 Posibilidad de integrar más sensores o expandir a múltiples taludes conectados en red.
 
-* **Tiempo y Espacio**
+* **Tiempo y Espacio:**
 Montaje compacto y validación en entorno simulado antes del despliegue físico.
 
 ---
