@@ -2,15 +2,15 @@
 
 1. Cisco Packet Tracer:
 
-* Configuración de router Wi-Fi, nodos ESP32 y clientes (PC/móvil).
+> * Configuración de router Wi-Fi, nodos ESP32 y clientes (PC/móvil).
 
-* Validación de que el tablero web solo es accesible dentro de la WLAN.
+> * Validación de que el tablero web solo es accesible dentro de la WLAN.
 
 2. Wokwi:
 
-* Simulación del ESP32 con sensores virtuales.
+> * Simulación del ESP32 con sensores virtuales.
 
-* Prueba de ISR y envío de datos al servidor web embebido.
+> * Prueba de ISR y envío de datos al servidor web embebido.
 
 ---
 
