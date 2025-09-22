@@ -17,7 +17,7 @@ En esta etapa se buscó validar la **conectividad y seguridad de acceso al table
 2. **Restricción de acceso:** intentos de conexión desde dispositivos fuera de la WLAN fueron bloqueados.  
 3. **Visualización del tablero:** el navegador del PC mostró datos en tiempo real e histórico de manera estable.  
 
-! *Este escenario demostró que el diseño cumple con la restricción de acceso local, garantizando seguridad de datos y evitando dependencia de internet externo.*  
+> *Este escenario demostró que el diseño cumple con la restricción de acceso local, garantizando seguridad de datos y evitando dependencia de internet externo.*  
 
 ---
 
@@ -42,7 +42,7 @@ Para validar la lógica embebida y los sensores, se utilizó el simulador **Wokw
 3. **Condiciones combinadas:** inclinación + lluvia + humedad activaron alerta tras superar los umbrales.  
 4. **Prueba de falsos positivos:** una sola variable fuera de rango **no generó alerta**, validando la eficacia de la lógica de fusión.  
 
-! *Este escenario confirmó la robustez del sistema embebido y su capacidad de detección confiable sin generar alarmas innecesarias.*  
+> *Este escenario confirmó la robustez del sistema embebido y su capacidad de detección confiable sin generar alarmas innecesarias.*  
 
 ---
 
