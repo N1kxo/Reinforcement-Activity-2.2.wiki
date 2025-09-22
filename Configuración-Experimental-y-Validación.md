@@ -1,4 +1,4 @@
-**Simulación**
+# **Simulación**
 
 1. Cisco Packet Tracer:
 
@@ -14,7 +14,7 @@
 
 ---
 
-**Resultados**
+# **Resultados**
 
 * Variables sensadas en tiempo real.
 
