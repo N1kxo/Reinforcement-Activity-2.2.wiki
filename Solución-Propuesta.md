@@ -1,53 +1,69 @@
 # Restricciones de Diseño
 
-- **Técnicas:** Uso de un **ESP32**, sensores de inclinación, humedad, vibración y lluvia; servidor web embebido; interrupciones para captura de datos.
+### Técnicas
+Uso de un **ESP32**, sensores de inclinación, humedad, vibración y lluvia; servidor web embebido; interrupciones para captura de datos.
 
-- **Regulatorias:** Acceso restringido exclusivamente a la **WLAN de la Alcaldía** (no uso de internet ni nube externa).
+### Regulatorias
+Acceso restringido exclusivamente a la **WLAN de la Alcaldía** (sin uso de internet ni nube externa).
 
-- **Económicas:** Hardware accesible y software libre (Arduino IDE, simuladores como Wokwi y Cisco Packet Tracer).
+### Económicas
+Hardware accesible y software libre (**Arduino IDE**, simuladores como **Wokwi** y **Cisco Packet Tracer**).
 
-- **Escalabilidad:** Posibilidad de integrar más sensores o expandir a múltiples taludes conectados en red.
+### Escalabilidad
+Posibilidad de integrar más sensores o expandir a múltiples taludes conectados en red.
 
-- **Tiempo y espacio:** Montaje compacto y validación en un entorno simulado antes de despliegue físico.
+### Tiempo y Espacio
+Montaje compacto y validación en entorno simulado antes del despliegue físico.
 
-## Arquitectura IoT Propuesta
+---
 
-La arquitectura combina dispositivos IoT, red y aplicación:
+# Arquitectura IoT Propuesta
 
-1. Capa de Percepción: Sensores de inclinación, humedad, vibración y lluvia.
+La arquitectura combina dispositivos IoT, red y aplicación en cuatro capas:
 
-2. Capa de Procesamiento (Edge): ESP32 con servidor web embebido y lógica de fusión.
+1. **Capa de Percepción:** Sensores de inclinación, humedad, vibración y lluvia.  
+2. **Capa de Procesamiento (Edge):** ESP32 con servidor web embebido y lógica de fusión.  
+3. **Capa de Red:** WLAN (Wi-Fi de la Alcaldía).  
+4. **Capa de Aplicación:** Tablero de control accesible desde navegador en PC o móvil autorizado.  
 
-3. Capa de Red: WLAN (Wi-Fi de la Alcaldía).
+<p align="center">  
+  <img width="740" height="706" alt="Arquitectura IoT" src="https://github.com/user-attachments/assets/bd4dc012-bab0-4969-9b51-d94fbdb09bcf" />  
+</p>  
 
-4. Capa de Aplicación: Tablero de control accesible desde navegador en PC o móvil autorizado.
+---
 
-<img width="740" height="706" alt="image" src="https://github.com/user-attachments/assets/bd4dc012-bab0-4969-9b51-d94fbdb09bcf" />
+## Diseño Modular
 
-### Diseño modular
+- **Módulo de Sensado:** adquisición de datos vía interrupciones (ISR).  
+- **Módulo de Procesamiento:** lógica de fusión → combinación de al menos 3 señales para activar alerta.  
+- **Módulo de Conectividad:** conexión Wi-Fi y servidor HTTP embebido.  
+- **Módulo de Notificación Local:** sirena + LED para alertas inmediatas.  
+- **Módulo de Tablero Web:** interfaz web para datos en tiempo real e históricos.  
 
-- **Módulo de Sensado:** adquisición de datos vía interrupciones (ISR).
+<p align="center">  
+  <img width="543" height="561" alt="Componentes Software" src="https://github.com/user-attachments/assets/455dfeca-1031-47cb-9dad-5763d52e9f54" />  
+</p>  
 
-- **Módulo de Procesamiento:** lógica de fusión → combinación de 3 señales mínimas para activar alerta.
+---
 
-- **Módulo de Conectividad:** conexión Wi-Fi, servidor HTTP embebido.
+## Flujo de Actividad del Sistema
 
-- **Módulo de Notificación Local:** sirena + LED para alertas inmediatas.
+El ciclo de operación sigue esta secuencia:
 
-- **Módulo de Tablero Web:** interfaz web para datos en tiempo real e históricos.
+1. Captura de datos por ISR.  
+2. Procesamiento con lógica de fusión.  
+3. Decisión: si las señales superan los umbrales → activar sirena y LED; de lo contrario, continuar monitoreo.  
+4. Envío de datos al servidor web.  
+5. Visualización en el tablero con actualización del historial.  
 
-<img width="543" height="561" alt="image" src="https://github.com/user-attachments/assets/455dfeca-1031-47cb-9dad-5763d52e9f54" />
+<p align="center">  
+  <img width="543" height="561" alt="Flujo de Actividad" src="https://github.com/user-attachments/assets/f121165e-3cf1-4d88-8b87-931cebc4163c" />  
+</p>  
 
-### Flujo de Actividad del Sistema
+---
 
-Se describe el ciclo de operación desde la captura de datos hasta la visualización, incluyendo decisiones lógicas. Esto cumple con “Representación clara del flujo de datos y decisiones”.
+## Protocolos de Red
 
-<img width="543" height="561" alt="image" src="https://github.com/user-attachments/assets/f121165e-3cf1-4d88-8b87-931cebc4163c" />
-
-### Protocolos de Red
-
-- **Wi-Fi (WLAN)**: conexión local sin internet.
-
-- **HTTP/REST:** comunicación entre ESP32 y tablero de control.
-
-- **MQTT (justificación académica):** Aunque no se implementa por restricción del reto, se explica que MQTT sería ideal en IoT distribuido por su bajo consumo de ancho de banda y soporte de publicación/suscripción.
+- **Wi-Fi (WLAN):** conexión local sin internet.  
+- **HTTP/REST:** comunicación entre ESP32 y tablero de control.  
+- **MQTT (justificación académica):** Aunque no se implementa por restricción del reto, se reconoce que sería ideal en IoT distribuido por su bajo consumo de ancho de banda y modelo de publicación/suscripción.  
