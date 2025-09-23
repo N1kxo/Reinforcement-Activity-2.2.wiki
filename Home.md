@@ -55,15 +55,3 @@ Este reto evidenció la necesidad de un sistema tecnológico para la **detecció
 - Integrantes:  
   * Nicolas Esteban Muñoz Sendoya
   * David Santiago Medina Buitrago
-
-### Actas de reuniones  
-- [Acta de Reunión 1](#)  
-- [Acta de Reunión 2](#)  
-- [Acta de Reunión 3](#)  
-
----
-
-## Referencias  
-- [Listado completo de fuentes y estándares](./Referencias)  
-
----
