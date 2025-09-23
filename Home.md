@@ -30,8 +30,8 @@ Este reto evidenció la necesidad de un sistema tecnológico para la **detecció
 ---
 
 ## Validación Experimental  
-- [Configuración experimental en Cisco Packet Tracer](./Configuracion-Experimental)  
-- [Resultados y análisis crítico](./Configuracion-Experimental)  
+- [Configuración experimental en Cisco Packet Tracer](./Configuración Experimental y Validación)  
+- [Resultados y análisis crítico](./Configuración Experimental y Validación)  
 
  Video demostrativo: [Ver en YouTube](#)  
 
