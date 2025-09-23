@@ -44,4 +44,5 @@ Los experimentos permitieron validar de manera integral la solución:
 
 - Capturas de **Cisco Packet Tracer** mostrando la topología de red, configuración de nodos y validación del acceso al tablero.  
 
-![Imagen de WhatsApp 2025-09-22 a las 21 01 50_e9cb4ad4](https://github.com/user-attachments/assets/a33f7f86-42f2-4632-bf4a-3c152ed0ea00)
+<img width="1112" height="442" alt="imagen_2025-09-22_223308482" src="https://github.com/user-attachments/assets/9aeaeaec-3edb-4bf9-bb6d-fbc750a332a9" />
+
